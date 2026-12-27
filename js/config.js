@@ -16,10 +16,14 @@ window.PGM_CONFIG = {
     youtube: "",
   },
 
+  /* Images du dashboard : assets/captures/01.png, 02.png, … (png, jpg, webp). */
+  captures: {
+    folder: "assets/captures",
+    max: 20,
+  },
+
   powerbi: {
     pbix: "assets/powerbi/rapport-kpi.pbix",
-    pdf: "assets/powerbi/rapport-kpi.pdf",
-    preview: "assets/powerbi/apercu.png",
   },
 
   rapport: {
@@ -41,7 +45,7 @@ window.PGM_CONFIG = {
       kind: "membre",
       authors: "MAATAOUI BELABBES Mohammed",
       title: "Article individuel",
-      theme: "Interface web et tableau de bord",
+      theme: "Backend, bases de données et cloud",
       file: "assets/articles/article-maataoui-belabbes.docx",
     },
     {
@@ -49,7 +53,7 @@ window.PGM_CONFIG = {
       kind: "membre",
       authors: "MJAHDI Abdelouahab",
       title: "Article individuel",
-      theme: "Backend, bases de données et cloud",
+      theme: "Développement web (frontend) et Business Intelligence",
       file: "assets/articles/article-mjahdi.docx",
     },
     {
@@ -57,7 +61,7 @@ window.PGM_CONFIG = {
       kind: "membre",
       authors: "ITTAS Abdelali",
       title: "Article individuel",
-      theme: "Capteurs, Raspberry Pi et acquisition",
+      theme: "Raspberry Pi, capteurs et câblage",
       file: "assets/articles/article-ittas.docx",
     },
     {
@@ -65,7 +69,7 @@ window.PGM_CONFIG = {
       kind: "membre",
       authors: "SAHRAOUI Youness",
       title: "Article individuel",
-      theme: "Prévisions (ML) et indicateurs Power BI",
+      theme: "Apprentissage automatique",
       file: "assets/articles/article-sahraoui.docx",
     },
   ],

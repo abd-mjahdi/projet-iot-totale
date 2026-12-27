@@ -63,7 +63,7 @@
 
     <main id="contenu">
       <section id="accueil" class="hero">
-        <div class="container hero-grid">
+        <div class="container">
           <div class="hero-copy">
             <p class="eyebrow">Projet IoT · ENSA Berrechid</p>
             <h1>Plant Growth Monitoring</h1>
@@ -95,38 +95,6 @@
               <li>Interface en français</li>
             </ul>
           </div>
-
-          <aside class="hero-panel" aria-label="Aperçu du tableau de bord">
-            <div class="panel-card">
-              <div class="panel-top">
-                <span class="panel-dot"></span>
-                <span class="panel-dot"></span>
-                <span class="panel-dot"></span>
-                <span class="panel-title">Plante du salon</span>
-                <span class="badge badge-ok">Dans la plage</span>
-              </div>
-              <div class="metrics">
-                <div>
-                  <p class="metric-label">Température</p>
-                  <p class="metric-value">22,4 <small>°C</small></p>
-                  <p class="metric-hint">Cible 18–26 °C</p>
-                </div>
-                <div>
-                  <p class="metric-label">Humidité</p>
-                  <p class="metric-value">48 <small>%</small></p>
-                  <p class="metric-hint">Cible 40–60 %</p>
-                </div>
-              </div>
-              <div class="comfort">
-                <div class="comfort-row">
-                  <span>Score de confort</span>
-                  <strong>86 / 100</strong>
-                </div>
-                <div class="bar" aria-hidden="true"><span style="width: 86%"></span></div>
-              </div>
-              <p class="forecast">Prévision +1 h · 22,8 °C · 49 %</p>
-            </div>
-          </aside>
         </div>
       </section>
 
@@ -229,36 +197,70 @@
       </section>
 
       <section id="code" class="section">
-        <div class="container split">
-          <div>
-            <p class="eyebrow">Dépôt</p>
-            <h2>Code source du projet</h2>
-            <p>
-              Le code (acquisition, API, dashboard, schéma SQL, scripts Pi) est
-              public. Ce site ne contient que la vitrine et les livrables
-              documentaires.
-            </p>
+        <div class="container">
+          <div class="split">
+            <div>
+              <p class="eyebrow">Dépôt</p>
+              <h2>Code source du projet</h2>
+              <p>
+                Le code (acquisition, API, dashboard, schéma SQL, scripts Pi) est
+                public. Ce site ne contient que la vitrine et les livrables
+                documentaires.
+              </p>
+            </div>
+            <a
+              class="repo-card"
+              href="https://github.com/abd-mjahdi/projet-iot"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <span class="repo-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="28" height="28">
+                  <path
+                    fill="currentColor"
+                    d="M12 2C6.48 2 2 6.58 2 12.26c0 4.52 2.87 8.35 6.84 9.71.5.1.68-.22.68-.49 0-.24-.01-.87-.01-1.71-2.78.62-3.37-1.37-3.37-1.37-.45-1.18-1.11-1.5-1.11-1.5-.91-.64.07-.63.07-.63 1 .07 1.53 1.06 1.53 1.06.9 1.57 2.36 1.12 2.94.86.09-.66.35-1.12.63-1.37-2.22-.26-4.56-1.14-4.56-5.07 0-1.12.39-2.03 1.03-2.75-.1-.26-.45-1.3.1-2.7 0 0 .84-.27 2.75 1.05A9.3 9.3 0 0 1 12 6.8c.85 0 1.71.12 2.51.35 1.9-1.32 2.74-1.05 2.74-1.05.55 1.4.2 2.44.1 2.7.65.72 1.03 1.63 1.03 2.75 0 3.94-2.34 4.8-4.57 5.06.36.32.68.94.68 1.9 0 1.37-.01 2.47-.01 2.81 0 .27.18.6.69.49A10.03 10.03 0 0 0 22 12.26C22 6.58 17.52 2 12 2z"
+                  />
+                </svg>
+              </span>
+              <span>
+                <strong>abd-mjahdi / projet-iot</strong>
+                <small>github.com/abd-mjahdi/projet-iot</small>
+              </span>
+              <span class="repo-go">Ouvrir →</span>
+            </a>
           </div>
-          <a
-            class="repo-card"
-            href="https://github.com/abd-mjahdi/projet-iot"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <span class="repo-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" width="28" height="28">
-                <path
-                  fill="currentColor"
-                  d="M12 2C6.48 2 2 6.58 2 12.26c0 4.52 2.87 8.35 6.84 9.71.5.1.68-.22.68-.49 0-.24-.01-.87-.01-1.71-2.78.62-3.37-1.37-3.37-1.37-.45-1.18-1.11-1.5-1.11-1.5-.91-.64.07-.63.07-.63 1 .07 1.53 1.06 1.53 1.06.9 1.57 2.36 1.12 2.94.86.09-.66.35-1.12.63-1.37-2.22-.26-4.56-1.14-4.56-5.07 0-1.12.39-2.03 1.03-2.75-.1-.26-.45-1.3.1-2.7 0 0 .84-.27 2.75 1.05A9.3 9.3 0 0 1 12 6.8c.85 0 1.71.12 2.51.35 1.9-1.32 2.74-1.05 2.74-1.05.55 1.4.2 2.44.1 2.7.65.72 1.03 1.63 1.03 2.75 0 3.94-2.34 4.8-4.57 5.06.36.32.68.94.68 1.9 0 1.37-.01 2.47-.01 2.81 0 .27.18.6.69.49A10.03 10.03 0 0 0 22 12.26C22 6.58 17.52 2 12 2z"
-                />
-              </svg>
-            </span>
-            <span>
-              <strong>abd-mjahdi / projet-iot</strong>
-              <small>github.com/abd-mjahdi/projet-iot</small>
-            </span>
-            <span class="repo-go">Ouvrir →</span>
-          </a>
+
+          <div class="captures-block">
+            <header class="section-head">
+              <p class="eyebrow">Aperçu du site</p>
+              <h3>Tableau de bord — captures d’écran</h3>
+              <p>
+                Images du frontend du projet, telles qu’affichées à l’écran.
+                Ce n’est pas une démonstration en direct.
+              </p>
+            </header>
+
+            <div class="slideshow" data-slideshow tabindex="0">
+              <div class="slideshow-frame" data-slideshow-frame>
+                <div class="video-placeholder" data-slideshow-placeholder>
+                  <div class="shots-mark" aria-hidden="true"></div>
+                  <p class="placeholder-title">Captures à venir</p>
+                  <p>Le diaporama s’affichera ici dès que les images seront déposées.</p>
+                </div>
+                <img data-slideshow-image hidden alt="Capture d’écran du tableau de bord" />
+                <button class="slideshow-nav prev" type="button" data-prev hidden aria-label="Capture précédente">
+                  ‹
+                </button>
+                <button class="slideshow-nav next" type="button" data-next hidden aria-label="Capture suivante">
+                  ›
+                </button>
+              </div>
+              <div class="slideshow-bar" data-slideshow-bar hidden>
+                <p class="slideshow-count" data-slideshow-count></p>
+                <div class="slideshow-dots" data-slideshow-dots></div>
+              </div>
+            </div>
+          </div>
         </div>
       </section>
 
@@ -273,31 +275,16 @@
             </p>
           </header>
 
-          <div class="resource-grid">
-            <article class="resource-card" data-file-card="powerbi-pbix">
-              <p class="resource-kicker">Fichier .pbix</p>
-              <h3>Rapport Power BI</h3>
-              <p>
-                Fichier à ouvrir avec Power BI Desktop (indicateurs, courbes et
-                alertes).
-              </p>
-              <p class="file-status" data-status>Bientôt disponible</p>
-              <a class="btn btn-primary" data-download href="#" hidden>Télécharger le .pbix</a>
-            </article>
-            <article class="resource-card" data-file-card="powerbi-pdf">
-              <p class="resource-kicker">Export PDF <span class="optional">(optionnel)</span></p>
-              <h3>Version consultable</h3>
-              <p>
-                Export PDF du rapport, pour le consulter sans Power BI Desktop.
-              </p>
-              <p class="file-status" data-status>Bientôt disponible</p>
-              <a class="btn btn-ghost" data-download href="#" hidden>Télécharger le PDF</a>
-            </article>
-          </div>
-          <figure class="preview-frame" data-powerbi-preview hidden>
-            <img alt="Aperçu du rapport Power BI" />
-            <figcaption>Aperçu du rapport Power BI</figcaption>
-          </figure>
+          <article class="resource-card resource-card-wide" data-file-card="powerbi-pbix">
+            <p class="resource-kicker">Fichier .pbix</p>
+            <h3>Rapport Power BI</h3>
+            <p>
+              Fichier à ouvrir avec Power BI Desktop (indicateurs, courbes et
+              alertes).
+            </p>
+            <p class="file-status" data-status>Bientôt disponible</p>
+            <a class="btn btn-primary" data-download href="#" hidden>Télécharger le .pbix</a>
+          </article>
         </div>
       </section>
 
@@ -374,22 +361,22 @@
             <li>
               <span class="avatar">MB</span>
               <strong>MAATAOUI BELABBES Mohammed</strong>
-              <small>Article · interface web et tableau de bord</small>
+              <small>Article · backend et cloud</small>
             </li>
             <li>
               <span class="avatar">MA</span>
               <strong>MJAHDI Abdelouahab</strong>
-              <small>Article · backend, bases et cloud</small>
+              <small>Article · frontend et Business Intelligence</small>
             </li>
             <li>
               <span class="avatar">IA</span>
               <strong>ITTAS Abdelali</strong>
-              <small>Article · capteurs et Raspberry Pi</small>
+              <small>Article · Raspberry Pi, capteurs et câblage</small>
             </li>
             <li>
               <span class="avatar">SY</span>
               <strong>SAHRAOUI Youness</strong>
-              <small>Article · ML et Power BI</small>
+              <small>Article · apprentissage automatique</small>
             </li>
           </ul>
         </div>

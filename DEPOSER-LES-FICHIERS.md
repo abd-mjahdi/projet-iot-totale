@@ -16,20 +16,25 @@ assets/video/poster.jpg
 
 Alternative YouTube : ouvrez `js/config.js` et remplissez `video.youtube` avec l’URL.
 
-## 2. Power BI / KPI
+## 2. Captures d’écran du tableau de bord
+
+Numérotez-les, à partir de `01` :
+
+```
+assets/captures/01.png
+assets/captures/02.png
+assets/captures/03.png
+```
+
+Formats acceptés : `.png`, `.jpg`, `.jpeg`, `.webp`. Le diaporama s’arrête au premier numéro manquant.
+
+## 3. Power BI / KPI
 
 ```
 assets/powerbi/rapport-kpi.pbix
 ```
 
-Optionnel :
-
-```
-assets/powerbi/rapport-kpi.pdf
-assets/powerbi/apercu.png
-```
-
-## 3. Articles (.docx) — 5 fichiers
+## 4. Articles (.docx) — 5 fichiers
 
 ```
 assets/articles/article-groupe.docx
@@ -41,7 +46,7 @@ assets/articles/article-sahraoui.docx
 
 Le bouton **Lire** convertit le Word dans le navigateur. **Télécharger** reste toujours disponible.
 
-## 4. Rapport de projet (.docx)
+## 5. Rapport de projet (.docx)
 
 ```
 assets/rapports/rapport-projet.docx

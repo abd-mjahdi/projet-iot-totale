@@ -84,9 +84,6 @@
 
   async function setupPowerBi() {
     var pbixCard = document.querySelector('[data-file-card="powerbi-pbix"]');
-    var pdfCard = document.querySelector('[data-file-card="powerbi-pdf"]');
-    var preview = document.querySelector("[data-powerbi-preview]");
-
     if (pbixCard && (await fileExists(config.powerbi.pbix))) {
       markReady(pbixCard.querySelector("[data-status]"), "Fichier disponible");
       enableDownload(
@@ -95,20 +92,119 @@
         "Télécharger le .pbix"
       );
     }
+  }
 
-    if (pdfCard && (await fileExists(config.powerbi.pdf))) {
-      markReady(pdfCard.querySelector("[data-status]"), "Fichier disponible");
-      enableDownload(
-        pdfCard.querySelector("[data-download]"),
-        config.powerbi.pdf,
-        "Télécharger le PDF"
-      );
+  async function discoverCaptures() {
+    var folder = (config.captures && config.captures.folder) || "assets/captures";
+    var max = (config.captures && config.captures.max) || 20;
+    var exts = [".png", ".jpg", ".jpeg", ".webp"];
+    var found = [];
+    for (var i = 1; i <= max; i++) {
+      var name = String(i).padStart(2, "0");
+      var hit = null;
+      for (var e = 0; e < exts.length; e++) {
+        var url = folder + "/" + name + exts[e];
+        if (await fileExists(url)) {
+          hit = url;
+          break;
+        }
+      }
+      if (!hit) break;
+      found.push(hit);
+    }
+    return found;
+  }
+
+  async function setupSlideshow() {
+    var root = document.querySelector("[data-slideshow]");
+    if (!root) return;
+
+    var frame = root.querySelector("[data-slideshow-frame]");
+    var placeholder = root.querySelector("[data-slideshow-placeholder]");
+    var img = root.querySelector("[data-slideshow-image]");
+    var prev = root.querySelector("[data-prev]");
+    var next = root.querySelector("[data-next]");
+    var bar = root.querySelector("[data-slideshow-bar]");
+    var count = root.querySelector("[data-slideshow-count]");
+    var dots = root.querySelector("[data-slideshow-dots]");
+    var slides = await discoverCaptures();
+    var index = 0;
+
+    if (!slides.length) return;
+
+    function show(i) {
+      index = (i + slides.length) % slides.length;
+      img.hidden = false;
+      img.src = slides[index];
+      img.alt = "Capture d’écran " + (index + 1) + " sur " + slides.length;
+      if (placeholder) placeholder.hidden = true;
+      if (prev) prev.hidden = slides.length < 2;
+      if (next) next.hidden = slides.length < 2;
+      if (bar) bar.hidden = false;
+      if (count) {
+        count.textContent = index + 1 + " / " + slides.length;
+      }
+      if (dots) {
+        Array.prototype.forEach.call(dots.children, function (dot, d) {
+          dot.classList.toggle("is-active", d === index);
+        });
+      }
     }
 
-    if (preview && (await fileExists(config.powerbi.preview))) {
-      preview.hidden = false;
-      preview.querySelector("img").src = config.powerbi.preview;
+    img.addEventListener("load", function () {
+      if (img.naturalWidth && img.naturalHeight && frame) {
+        frame.style.aspectRatio = img.naturalWidth + " / " + img.naturalHeight;
+      }
+    });
+
+    if (dots) {
+      dots.innerHTML = "";
+      slides.forEach(function (_slide, d) {
+        var btn = document.createElement("button");
+        btn.type = "button";
+        btn.setAttribute("aria-label", "Aller à la capture " + (d + 1));
+        btn.addEventListener("click", function () {
+          show(d);
+        });
+        dots.appendChild(btn);
+      });
     }
+
+    if (prev) {
+      prev.addEventListener("click", function () {
+        show(index - 1);
+      });
+    }
+    if (next) {
+      next.addEventListener("click", function () {
+        show(index + 1);
+      });
+    }
+
+    root.addEventListener("keydown", function (event) {
+      if (event.key === "ArrowLeft") {
+        event.preventDefault();
+        show(index - 1);
+      }
+      if (event.key === "ArrowRight") {
+        event.preventDefault();
+        show(index + 1);
+      }
+    });
+
+    var touchX = null;
+    root.addEventListener("touchstart", function (event) {
+      if (event.changedTouches[0]) touchX = event.changedTouches[0].clientX;
+    }, { passive: true });
+    root.addEventListener("touchend", function (event) {
+      if (touchX == null || !event.changedTouches[0]) return;
+      var dx = event.changedTouches[0].clientX - touchX;
+      touchX = null;
+      if (Math.abs(dx) < 40) return;
+      show(index + (dx < 0 ? 1 : -1));
+    }, { passive: true });
+
+    show(0);
   }
 
   function initials(name) {
@@ -184,6 +280,7 @@
 
   setupVideo();
   setupPowerBi();
+  setupSlideshow();
   setupArticles();
   setupRapport();
 })();
