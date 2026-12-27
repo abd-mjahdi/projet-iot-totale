@@ -42,7 +42,7 @@ window.PGM_CONFIG = {
       authors: "Équipe Plant Growth Monitoring",
       title: "Article collectif — vue d’ensemble du projet",
       theme: "Plant Growth Monitoring : architecture, résultats et perspectives",
-      file: "assets/articles/article-groupe.docx",
+      file: "assets/articles/article-groupe.pdf",
     },
     {
       id: "maataoui",
@@ -50,7 +50,7 @@ window.PGM_CONFIG = {
       authors: "MAATAOUI BELABBES Mohammed",
       title: "Article individuel",
       theme: "Détection précoce des maladies",
-      file: "assets/articles/article-maataoui-belabbes.docx",
+      file: "assets/articles/article-maataoui-belabbes.pdf",
     },
     {
       id: "mjahdi",
@@ -58,7 +58,7 @@ window.PGM_CONFIG = {
       authors: "MJAHDI Abdelouahab",
       title: "Article individuel",
       theme: "Prédiction du rendement",
-      file: "assets/articles/article-mjahdi.docx",
+      file: "assets/articles/article-mjahdi.pdf",
     },
     {
       id: "ittas",
@@ -66,7 +66,7 @@ window.PGM_CONFIG = {
       authors: "ITTAS Abdelali",
       title: "Article individuel",
       theme: "Réseaux de capteurs agricoles économes",
-      file: "assets/articles/article-ittas.docx",
+      file: "assets/articles/article-ittas.pdf",
     },
     {
       id: "sahraoui",
@@ -74,7 +74,7 @@ window.PGM_CONFIG = {
       authors: "SAHRAOUI Youness",
       title: "Article individuel",
       theme: "Irrigation intelligente sous stress hydrique",
-      file: "assets/articles/article-sahraoui.docx",
+      file: "assets/articles/article-sahraoui.pdf",
     },
   ],
 };

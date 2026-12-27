@@ -1,9 +1,9 @@
 # Articles
 
-- `article-groupe.docx`
-- `article-maataoui-belabbes.docx`
-- `article-mjahdi.docx`
-- `article-ittas.docx`
-- `article-sahraoui.docx`
+- `article-groupe.pdf`
+- `article-maataoui-belabbes.pdf`
+- `article-mjahdi.pdf`
+- `article-ittas.pdf`
+- `article-sahraoui.pdf`
 
-Chaque article a aussi sa version `.pdf` (même nom), affichée par le bouton « Lire ».
+Le même PDF sert à la lecture et au téléchargement.

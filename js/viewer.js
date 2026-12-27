@@ -32,7 +32,7 @@
   }
 
   const PDFJS = "https://cdn.jsdelivr.net/npm/pdfjs-dist@4.10.38/build/";
-  const pdfUrl = article.file.replace(/\.docx$/i, ".pdf");
+  const pdfUrl = article.file;
   const openEl = document.querySelector("[data-article-open]");
 
   function exists(url) {

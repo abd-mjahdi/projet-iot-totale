@@ -32,11 +32,11 @@ Voir [DEPOSER-LES-FICHIERS.md](DEPOSER-LES-FICHIERS.md). Les chemins sont aussi 
 | Captures du dashboard | `assets/captures/01.png`, `02.png`, … |
 | Power BI | `assets/powerbi/rapport-kpi.pbix` |
 | Présentation PowerPoint | `assets/presentation/presentation.pptx` |
-| Article groupe | `assets/articles/article-groupe.docx` |
-| Article MAATAOUI BELABBES Mohammed | `assets/articles/article-maataoui-belabbes.docx` |
-| Article MJAHDI Abdelouahab | `assets/articles/article-mjahdi.docx` |
-| Article ITTAS Abdelali | `assets/articles/article-ittas.docx` |
-| Article SAHRAOUI Youness | `assets/articles/article-sahraoui.docx` |
+| Article groupe | `assets/articles/article-groupe.pdf` |
+| Article MAATAOUI BELABBES Mohammed | `assets/articles/article-maataoui-belabbes.pdf` |
+| Article MJAHDI Abdelouahab | `assets/articles/article-mjahdi.pdf` |
+| Article ITTAS Abdelali | `assets/articles/article-ittas.pdf` |
+| Article SAHRAOUI Youness | `assets/articles/article-sahraoui.pdf` |
 | Rapport PDF | `assets/rapports/rapport-projet.pdf` |
 
 Si la vidéo dépasse **100 Mo**, GitHub la refusera : hébergez-la sur YouTube et collez l’URL dans `js/config.js` (`video.youtube`).

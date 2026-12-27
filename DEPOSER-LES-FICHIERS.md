@@ -40,19 +40,19 @@ assets/powerbi/rapport-kpi.pbix
 assets/presentation/presentation.pptx
 ```
 
-## 5. Articles (.docx + .pdf) — 5 articles
+## 5. Articles (.pdf) — 5 fichiers
 
 ```
-assets/articles/article-groupe.docx
-assets/articles/article-maataoui-belabbes.docx
-assets/articles/article-mjahdi.docx
-assets/articles/article-ittas.docx
-assets/articles/article-sahraoui.docx
+assets/articles/article-groupe.pdf
+assets/articles/article-maataoui-belabbes.pdf
+assets/articles/article-mjahdi.pdf
+assets/articles/article-ittas.pdf
+assets/articles/article-sahraoui.pdf
 ```
 
-Déposez aussi la version PDF de chaque article, avec le même nom (ex. `article-groupe.pdf`). Dans Word : **Fichier > Exporter > Créer un PDF**. Refaites cet export après chaque modification du Word.
+Pour mettre à jour un article, remplacez son PDF en gardant le même nom.
 
-Le bouton **Lire** affiche le PDF. **Télécharger** fournit le fichier Word.
+Le bouton **Lire** affiche le PDF dans la page. **Télécharger** fournit le même fichier.
 
 ## 6. Rapport de projet (.pdf)
 
