@@ -34,7 +34,13 @@ Formats acceptés : `.png`, `.jpg`, `.jpeg`, `.webp`. Le diaporama s’arrête a
 assets/powerbi/rapport-kpi.pbix
 ```
 
-## 4. Articles (.docx) — 5 fichiers
+## 4. Présentation PowerPoint
+
+```
+assets/presentation/presentation.pptx
+```
+
+## 5. Articles (.docx) — 5 fichiers
 
 ```
 assets/articles/article-groupe.docx
@@ -46,7 +52,7 @@ assets/articles/article-sahraoui.docx
 
 Le bouton **Lire** convertit le Word dans le navigateur. **Télécharger** reste toujours disponible.
 
-## 5. Rapport de projet (.docx)
+## 6. Rapport de projet (.docx)
 
 ```
 assets/rapports/rapport-projet.docx

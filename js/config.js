@@ -26,6 +26,10 @@ window.PGM_CONFIG = {
     pbix: "assets/powerbi/rapport-kpi.pbix",
   },
 
+  presentation: {
+    file: "assets/presentation/presentation.pptx",
+  },
+
   rapport: {
     file: "assets/rapports/rapport-projet.docx",
     title: "Rapport de projet",

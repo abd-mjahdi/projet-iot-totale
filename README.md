@@ -31,6 +31,7 @@ Voir [DEPOSER-LES-FICHIERS.md](DEPOSER-LES-FICHIERS.md). Les chemins sont aussi 
 | Affiche vidéo (optionnel) | `assets/video/poster.jpg` |
 | Captures du dashboard | `assets/captures/01.png`, `02.png`, … |
 | Power BI | `assets/powerbi/rapport-kpi.pbix` |
+| Présentation PowerPoint | `assets/presentation/presentation.pptx` |
 | Article groupe | `assets/articles/article-groupe.docx` |
 | Article MAATAOUI BELABBES Mohammed | `assets/articles/article-maataoui-belabbes.docx` |
 | Article MJAHDI Abdelouahab | `assets/articles/article-mjahdi.docx` |

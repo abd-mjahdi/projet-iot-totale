@@ -278,9 +278,23 @@
     }
   }
 
+  async function setupPresentation() {
+    var status = document.querySelector("[data-presentation-status]");
+    var link = document.querySelector("[data-presentation-download]");
+    if (await fileExists(config.presentation.file)) {
+      markReady(status, "Fichier disponible");
+      enableDownload(
+        link,
+        config.presentation.file,
+        "Télécharger la présentation"
+      );
+    }
+  }
+
   setupVideo();
   setupPowerBi();
   setupSlideshow();
   setupArticles();
   setupRapport();
+  setupPresentation();
 })();
