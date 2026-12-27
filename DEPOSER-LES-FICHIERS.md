@@ -40,7 +40,7 @@ assets/powerbi/rapport-kpi.pbix
 assets/presentation/presentation.pptx
 ```
 
-## 5. Articles (.docx) — 5 fichiers
+## 5. Articles (.docx + .pdf) — 5 articles
 
 ```
 assets/articles/article-groupe.docx
@@ -50,7 +50,9 @@ assets/articles/article-ittas.docx
 assets/articles/article-sahraoui.docx
 ```
 
-Le bouton **Lire** convertit le Word dans le navigateur. **Télécharger** reste toujours disponible.
+Déposez aussi la version PDF de chaque article, avec le même nom (ex. `article-groupe.pdf`). Dans Word : **Fichier > Exporter > Créer un PDF**. Refaites cet export après chaque modification du Word.
+
+Le bouton **Lire** affiche le PDF. **Télécharger** fournit le fichier Word.
 
 ## 6. Rapport de projet (.pdf)
 
