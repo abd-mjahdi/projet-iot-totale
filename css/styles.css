@@ -196,8 +196,22 @@ code {
   padding: 4.5rem 0 5rem;
 }
 
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  gap: 3rem;
+  align-items: center;
+}
+
 .hero-copy {
   max-width: 42rem;
+}
+
+.hero-photo {
+  width: 100%;
+  height: auto;
+  border-radius: var(--rayon);
+  box-shadow: var(--ombre);
 }
 
 .eyebrow {
@@ -827,6 +841,7 @@ h2 {
 }
 
 @media (max-width: 860px) {
+  .hero-grid,
   .flow,
   .split,
   .resource-grid,
