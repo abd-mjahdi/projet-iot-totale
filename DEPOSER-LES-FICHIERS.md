@@ -52,10 +52,10 @@ assets/articles/article-sahraoui.docx
 
 Le bouton **Lire** convertit le Word dans le navigateur. **Télécharger** reste toujours disponible.
 
-## 6. Rapport de projet (.docx)
+## 6. Rapport de projet (.pdf)
 
 ```
-assets/rapports/rapport-projet.docx
+assets/rapports/rapport-projet.pdf
 ```
 
 Le rapport n’est pas lu dans le navigateur : bouton de téléchargement uniquement.

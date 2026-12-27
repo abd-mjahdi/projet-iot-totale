@@ -113,40 +113,39 @@
 
           <div class="prose-block">
             <p>
-              Une plante d’intérieur est suivie en continu. Un
-              <strong>Raspberry Pi 5</strong> lit périodiquement la température
-              et l’humidité sur un <strong>DHT11 réel</strong> (aucune valeur
-              simulée). Les mesures s’affichent sur un LCD 16×2. Hors des plages
-              de confort (18–26 °C et 40–60 %), une LED clignote et un buzzer
-              émet un bip court. Une webcam USB filme la plante.
+              Toutes les 30 secondes, le <strong>Raspberry Pi 5</strong> relève
+              la température et l’humidité relative de l’air près de la plante
+              grâce au capteur <strong>DHT11</strong>. L’écran LCD 16×2 affiche
+              les mesures. Si la température sort de la plage de 18 à 26 °C ou
+              si l’humidité sort de celle de 40 à 60 %, le système enregistre
+              une alerte consultable sur le tableau de bord.
             </p>
             <p>
-              Les données sont enregistrées dans une base
-              <strong>MariaDB locale</strong> (source de vérité, y compris sans
-              Internet) et, lorsque le réseau le permet, copiées vers
-              <strong>AWS RDS</strong> pour Power BI. Un dashboard
-              <strong>React + FastAPI</strong> montre les courbes, les alertes et
-              le flux caméra. Un modèle d’apprentissage automatique propose des
-              prévisions de température et d’humidité sur un horizon de
-              <strong>1 à 6 heures</strong>.
+              Le tableau de bord <strong>React et FastAPI</strong> permet de
+              consulter l’historique des mesures, de voir la plante en direct
+              grâce à la webcam USB et de suivre les prévisions de température
+              et d’humidité à <strong>1 à 6 heures</strong>. Le Raspberry Pi
+              conserve les relevés dans <strong>MariaDB</strong>, même sans
+              Internet. Quand la connexion le permet, il envoie aussi les
+              nouveaux relevés à <strong>AWS RDS</strong> pour Power BI.
             </p>
           </div>
 
           <ol class="flow" aria-label="Parcours de la donnée">
             <li>
               <span>01</span>
-              <h3>Capteurs</h3>
-              <p>DHT11, LCD, LED, buzzer et webcam USB.</p>
+              <h3>Matériel</h3>
+              <p>Capteur DHT11, écran LCD 16×2 et webcam USB.</p>
             </li>
             <li>
               <span>02</span>
               <h3>Raspberry Pi</h3>
-              <p>Acquisition GPIO, FastAPI et MariaDB locale.</p>
+              <p>Lecture du capteur et stockage local dans MariaDB.</p>
             </li>
             <li>
               <span>03</span>
               <h3>Tableau de bord</h3>
-              <p>Graphiques, alertes et caméra en français.</p>
+              <p>Courbes, historique des alertes et vidéo en direct.</p>
             </li>
             <li>
               <span>04</span>
@@ -174,8 +173,8 @@
             <p class="eyebrow">Démonstration</p>
             <h2>Vidéo du système en fonctionnement</h2>
             <p>
-              La vidéo montre le capteur, l’écran LCD, les alertes et le
-              tableau de bord en conditions réelles.
+              La vidéo montre le capteur, l’écran LCD et la consultation
+              des alertes sur le tableau de bord.
             </p>
           </header>
 
@@ -292,7 +291,7 @@
       <section id="presentation" class="section">
         <div class="container split">
           <div>
-            <p class="eyebrow">Soutenance</p>
+            <p class="eyebrow">Projet du module IoT</p>
             <h2>Présentation PowerPoint</h2>
             <p>
               Diaporama présenté à l’oral. Le fichier se télécharge en .pptx
@@ -349,12 +348,10 @@
       <section id="rapport" class="section">
         <div class="container split">
           <div>
-            <p class="eyebrow">Mémoire</p>
+            <p class="eyebrow">Module IoT</p>
             <h2>Rapport de projet</h2>
             <p>
-              Le rapport Word n’est pas affiché dans le navigateur (la mise en
-              page d’un mémoire se prête mal à une conversion). Il se
-              télécharge en .docx.
+              Le rapport de 13 pages présente le montage, les essais logiciels et les résultats des prévisions sur le jeu de données UCI.
             </p>
             <p class="file-status" data-status data-rapport-status>
               Bientôt disponible
@@ -370,7 +367,7 @@
               <span></span>
               <span></span>
             </div>
-            <p>rapport-projet.docx</p>
+            <p>rapport-projet.pdf</p>
           </div>
         </div>
       </section>

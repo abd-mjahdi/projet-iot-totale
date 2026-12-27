@@ -37,7 +37,7 @@ Voir [DEPOSER-LES-FICHIERS.md](DEPOSER-LES-FICHIERS.md). Les chemins sont aussi 
 | Article MJAHDI Abdelouahab | `assets/articles/article-mjahdi.docx` |
 | Article ITTAS Abdelali | `assets/articles/article-ittas.docx` |
 | Article SAHRAOUI Youness | `assets/articles/article-sahraoui.docx` |
-| Rapport Word | `assets/rapports/rapport-projet.docx` |
+| Rapport PDF | `assets/rapports/rapport-projet.pdf` |
 
 Si la vidéo dépasse **100 Mo**, GitHub la refusera : hébergez-la sur YouTube et collez l’URL dans `js/config.js` (`video.youtube`).
 

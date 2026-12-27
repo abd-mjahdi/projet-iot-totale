@@ -31,7 +31,7 @@ window.PGM_CONFIG = {
   },
 
   rapport: {
-    file: "assets/rapports/rapport-projet.docx",
+    file: "assets/rapports/rapport-projet.pdf",
     title: "Rapport de projet",
   },
 
