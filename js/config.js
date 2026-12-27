@@ -49,7 +49,7 @@ window.PGM_CONFIG = {
       kind: "membre",
       authors: "MAATAOUI BELABBES Mohammed",
       title: "Article individuel",
-      theme: "Backend, bases de données et cloud",
+      theme: "Détection précoce des maladies",
       file: "assets/articles/article-maataoui-belabbes.docx",
     },
     {
@@ -57,7 +57,7 @@ window.PGM_CONFIG = {
       kind: "membre",
       authors: "MJAHDI Abdelouahab",
       title: "Article individuel",
-      theme: "Développement web (frontend) et Business Intelligence",
+      theme: "Prédiction du rendement",
       file: "assets/articles/article-mjahdi.docx",
     },
     {
@@ -65,7 +65,7 @@ window.PGM_CONFIG = {
       kind: "membre",
       authors: "ITTAS Abdelali",
       title: "Article individuel",
-      theme: "Raspberry Pi, capteurs et câblage",
+      theme: "Réseaux de capteurs agricoles économes",
       file: "assets/articles/article-ittas.docx",
     },
     {
@@ -73,7 +73,7 @@ window.PGM_CONFIG = {
       kind: "membre",
       authors: "SAHRAOUI Youness",
       title: "Article individuel",
-      theme: "Apprentissage automatique",
+      theme: "Irrigation intelligente sous stress hydrique",
       file: "assets/articles/article-sahraoui.docx",
     },
   ],
