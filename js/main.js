@@ -62,7 +62,7 @@
       embed.innerHTML =
         '<iframe src="https://www.youtube.com/embed/' +
         yt +
-        '" title="Démonstration Plant Growth Monitoring" allowfullscreen allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"></iframe>';
+        '?autoplay=1&mute=1" title="Démonstration Plant Growth Monitoring" allowfullscreen allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"></iframe>';
       if (placeholder) placeholder.hidden = true;
       if (video) video.hidden = true;
       return;
@@ -73,12 +73,15 @@
       if (await fileExists(config.video.poster)) {
         video.poster = config.video.poster;
       }
+      video.autoplay = true;
+      video.muted = true;
       var source = document.createElement("source");
       source.src = config.video.file;
       source.type = "video/mp4";
       video.appendChild(source);
       video.hidden = false;
       if (placeholder) placeholder.hidden = true;
+      video.play().catch(function () {});
     }
   }
 
