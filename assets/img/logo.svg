@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" role="img" aria-label="Plant Growth Monitoring">
+  <rect width="48" height="48" rx="12" fill="#394867"/>
+  <path d="M24 28.5c-6.2-1.4-9.6-6.6-9.6-12.8 6.4 1 9.6 5.8 9.6 12.8z" fill="#9BA4B5"/>
+  <path d="M24 30c6.4-1.2 10.4-6.2 10.4-13.2-6.6 1.2-10.4 6.4-10.4 13.2z" fill="#F1F6F9"/>
+  <path d="M24 36.5V22" stroke="#F1F6F9" stroke-width="2.1" stroke-linecap="round"/>
+  <path d="M18.2 37.2h11.6l-1.2 4.2H19.4z" fill="#F1F6F9"/>
+  <rect x="17" y="35.4" width="14" height="2.2" rx="1" fill="#9BA4B5"/>
+</svg>
