@@ -210,34 +210,16 @@
     show(0);
   }
 
-  function initials(name) {
-    return name
-      .split(" ")
-      .filter(Boolean)
-      .slice(0, 2)
-      .map(function (part) {
-        return part[0];
-      })
-      .join("")
-      .toUpperCase();
-  }
-
   function articleCard(article) {
     var articleEl = document.createElement("article");
     articleEl.className = "article-card";
     articleEl.setAttribute("data-article-card", article.id);
     articleEl.innerHTML =
-      '<span class="avatar">' +
-      initials(article.authors) +
-      "</span>" +
-      '<p class="resource-kicker">Article individuel</p>' +
-      "<h3>" +
-      article.authors +
-      "</h3>" +
-      "<p>" +
+      "<div><h3>" +
       article.theme +
-      "</p>" +
-      '<p class="file-status" data-status>Bientôt disponible</p>' +
+      '</h3><p class="article-authors">' +
+      article.authors +
+      '</p><p class="file-status" data-status>Bientôt disponible</p></div>' +
       '<div class="card-actions">' +
       '<a class="btn btn-primary" data-view href="article.html?id=' +
       article.id +
